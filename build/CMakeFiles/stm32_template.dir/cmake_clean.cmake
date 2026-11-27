@@ -13,6 +13,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/stm32_template.dir/syscalls/syscalls.c.obj.d"
   "CMakeFiles/stm32_template.dir/timer.c.obj"
   "CMakeFiles/stm32_template.dir/timer.c.obj.d"
+  "CMakeFiles/stm32_template.dir/uart.c.obj"
+  "CMakeFiles/stm32_template.dir/uart.c.obj.d"
   "build/stm32_template.elf"
   "build/stm32_template.pdb"
 )

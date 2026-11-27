@@ -5,10 +5,9 @@ CMakeFiles/stm32_template.dir/main.c.obj: /home/vboxuser/mc/stm32_pm2026/main.c 
   /home/vboxuser/mc/stm32_pm2026/cmsis/core_cm3.h \
   /home/vboxuser/mc/stm32_pm2026/cmsis/core_cmFunc.h \
   /home/vboxuser/mc/stm32_pm2026/cmsis/core_cmInstr.h \
-  /home/vboxuser/mc/stm32_pm2026/ssd1306.h \
   /home/vboxuser/mc/stm32_pm2026/stm32/stm32f10x.h \
   /home/vboxuser/mc/stm32_pm2026/stm32/system_stm32f10x.h \
-  /home/vboxuser/mc/stm32_pm2026/timer.h \
+  /home/vboxuser/mc/stm32_pm2026/uart.h \
   /usr/lib/gcc/arm-none-eabi/14.2.1/include/stdint.h
 
 CMakeFiles/stm32_template.dir/spi.c.obj: /home/vboxuser/mc/stm32_pm2026/spi.c \
@@ -76,6 +75,17 @@ CMakeFiles/stm32_template.dir/timer.c.obj: /home/vboxuser/mc/stm32_pm2026/timer.
   /home/vboxuser/mc/stm32_pm2026/timer.h \
   /usr/lib/gcc/arm-none-eabi/14.2.1/include/stdint.h
 
+CMakeFiles/stm32_template.dir/uart.c.obj: /home/vboxuser/mc/stm32_pm2026/uart.c \
+  /home/vboxuser/mc/stm32_pm2026/cmsis/core_cm3.h \
+  /home/vboxuser/mc/stm32_pm2026/cmsis/core_cmFunc.h \
+  /home/vboxuser/mc/stm32_pm2026/cmsis/core_cmInstr.h \
+  /home/vboxuser/mc/stm32_pm2026/stm32/stm32f10x.h \
+  /home/vboxuser/mc/stm32_pm2026/stm32/system_stm32f10x.h \
+  /home/vboxuser/mc/stm32_pm2026/uart.h \
+  /usr/lib/gcc/arm-none-eabi/14.2.1/include/stdint.h
+
+
+/home/vboxuser/mc/stm32_pm2026/uart.c:
 
 /usr/include/newlib/time.h:
 
@@ -91,6 +101,16 @@ CMakeFiles/stm32_template.dir/timer.c.obj: /home/vboxuser/mc/stm32_pm2026/timer.
 
 /usr/include/newlib/sys/config.h:
 
+/usr/include/newlib/sys/_stdint.h:
+
+/usr/include/newlib/sys/_types.h:
+
+/home/vboxuser/mc/stm32_pm2026/stm32/stm32f10x.h:
+
+/usr/include/newlib/sys/types.h:
+
+/usr/include/newlib/machine/types.h:
+
 /home/vboxuser/mc/stm32_pm2026/ssd1306.c:
 
 /usr/lib/gcc/arm-none-eabi/14.2.1/include/stdarg.h:
@@ -99,27 +119,17 @@ CMakeFiles/stm32_template.dir/timer.c.obj: /home/vboxuser/mc/stm32_pm2026/timer.
 
 /usr/lib/gcc/arm-none-eabi/14.2.1/include/stdint.h:
 
+/home/vboxuser/mc/stm32_pm2026/uart.h:
+
+/home/vboxuser/mc/stm32_pm2026/cmsis/core_cm3.h:
+
 /home/vboxuser/mc/stm32_pm2026/stm32/system_stm32f10x.h:
 
 /usr/include/newlib/sys/_pthreadtypes.h:
 
-/home/vboxuser/mc/stm32_pm2026/syscalls/syscalls.c:
-
-/usr/include/newlib/sys/_timespec.h:
-
-/home/vboxuser/mc/stm32_pm2026/stm32/stm32f10x.h:
-
-/usr/include/newlib/sys/types.h:
-
-/usr/include/newlib/machine/types.h:
-
-/usr/include/newlib/sys/_stdint.h:
-
-/usr/include/newlib/sys/_types.h:
+/home/vboxuser/mc/stm32_pm2026/stm32/startup/startup_stm32f10x_md.c:
 
 /home/vboxuser/mc/stm32_pm2026/spi.h:
-
-/home/vboxuser/mc/stm32_pm2026/stm32/startup/startup_stm32f10x_md.c:
 
 /home/vboxuser/mc/stm32_pm2026/cmsis/core_cmInstr.h:
 
@@ -127,11 +137,13 @@ CMakeFiles/stm32_template.dir/timer.c.obj: /home/vboxuser/mc/stm32_pm2026/timer.
 
 /home/vboxuser/mc/stm32_pm2026/spi.c:
 
-/home/vboxuser/mc/stm32_pm2026/cmsis/core_cm3.h:
-
 /home/vboxuser/mc/stm32_pm2026/cmsis/core_cmFunc.h:
 
 /home/vboxuser/mc/stm32_pm2026/stm32/system_stm32f10x.c:
+
+/usr/include/newlib/sys/_timespec.h:
+
+/home/vboxuser/mc/stm32_pm2026/syscalls/syscalls.c:
 
 /usr/include/newlib/_ansi.h:
 

@@ -336,6 +336,30 @@ timer.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/stm32_template.dir/build.make CMakeFiles/stm32_template.dir/timer.c.s
 .PHONY : timer.c.s
 
+uart.obj: uart.c.obj
+.PHONY : uart.obj
+
+# target to build an object file
+uart.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stm32_template.dir/build.make CMakeFiles/stm32_template.dir/uart.c.obj
+.PHONY : uart.c.obj
+
+uart.i: uart.c.i
+.PHONY : uart.i
+
+# target to preprocess a source file
+uart.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stm32_template.dir/build.make CMakeFiles/stm32_template.dir/uart.c.i
+.PHONY : uart.c.i
+
+uart.s: uart.c.s
+.PHONY : uart.s
+
+# target to generate assembly for a file
+uart.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stm32_template.dir/build.make CMakeFiles/stm32_template.dir/uart.c.s
+.PHONY : uart.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -369,6 +393,9 @@ help:
 	@echo "... timer.obj"
 	@echo "... timer.i"
 	@echo "... timer.s"
+	@echo "... uart.obj"
+	@echo "... uart.i"
+	@echo "... uart.s"
 .PHONY : help
 
 

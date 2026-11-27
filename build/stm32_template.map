@@ -122,8 +122,19 @@ Discarded input sections
  .text          0x00000000        0x0 CMakeFiles/stm32_template.dir/spi.c.obj
  .data          0x00000000        0x0 CMakeFiles/stm32_template.dir/spi.c.obj
  .bss           0x00000000        0x0 CMakeFiles/stm32_template.dir/spi.c.obj
+ .text.SPI1_Init
+                0x00000000       0x5c CMakeFiles/stm32_template.dir/spi.c.obj
+ .text.SPI1_Write
+                0x00000000       0x30 CMakeFiles/stm32_template.dir/spi.c.obj
  .text.SPI1_Read
                 0x00000000       0x30 CMakeFiles/stm32_template.dir/spi.c.obj
+ .debug_info    0x00000000      0x2de CMakeFiles/stm32_template.dir/spi.c.obj
+ .debug_abbrev  0x00000000       0xea CMakeFiles/stm32_template.dir/spi.c.obj
+ .debug_aranges
+                0x00000000       0x30 CMakeFiles/stm32_template.dir/spi.c.obj
+ .debug_rnglists
+                0x00000000       0x1f CMakeFiles/stm32_template.dir/spi.c.obj
+ .debug_macro   0x00000000       0x5f CMakeFiles/stm32_template.dir/spi.c.obj
  .debug_macro   0x00000000      0xaba CMakeFiles/stm32_template.dir/spi.c.obj
  .debug_macro   0x00000000      0x34e CMakeFiles/stm32_template.dir/spi.c.obj
  .debug_macro   0x00000000       0x56 CMakeFiles/stm32_template.dir/spi.c.obj
@@ -131,6 +142,12 @@ Discarded input sections
  .debug_macro   0x00000000       0x18 CMakeFiles/stm32_template.dir/spi.c.obj
  .debug_macro   0x00000000      0xa8b CMakeFiles/stm32_template.dir/spi.c.obj
  .debug_macro   0x00000000     0x7def CMakeFiles/stm32_template.dir/spi.c.obj
+ .debug_line    0x00000000      0x1bb CMakeFiles/stm32_template.dir/spi.c.obj
+ .debug_str     0x00000000    0x33478 CMakeFiles/stm32_template.dir/spi.c.obj
+ .comment       0x00000000       0x27 CMakeFiles/stm32_template.dir/spi.c.obj
+ .debug_frame   0x00000000       0x78 CMakeFiles/stm32_template.dir/spi.c.obj
+ .ARM.attributes
+                0x00000000       0x2d CMakeFiles/stm32_template.dir/spi.c.obj
  .group         0x00000000        0xc CMakeFiles/stm32_template.dir/ssd1306.c.obj
  .group         0x00000000        0xc CMakeFiles/stm32_template.dir/ssd1306.c.obj
  .group         0x00000000        0xc CMakeFiles/stm32_template.dir/ssd1306.c.obj
@@ -141,6 +158,25 @@ Discarded input sections
  .text          0x00000000        0x0 CMakeFiles/stm32_template.dir/ssd1306.c.obj
  .data          0x00000000        0x0 CMakeFiles/stm32_template.dir/ssd1306.c.obj
  .bss           0x00000000        0x0 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .rodata.digits_5x7
+                0x00000000       0x32 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .text.delay_ms
+                0x00000000       0x34 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .text.ssd1306_write_cmd
+                0x00000000       0x44 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .text.ssd1306_write_data
+                0x00000000       0x44 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .text.ssd1306_init
+                0x00000000       0xcc CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .text.ssd1306_draw_digit
+                0x00000000       0x74 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .debug_info    0x00000000      0x22b CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .debug_abbrev  0x00000000      0x1a9 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .debug_aranges
+                0x00000000       0x40 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .debug_rnglists
+                0x00000000       0x2c CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .debug_macro   0x00000000       0x7b CMakeFiles/stm32_template.dir/ssd1306.c.obj
  .debug_macro   0x00000000      0xaba CMakeFiles/stm32_template.dir/ssd1306.c.obj
  .debug_macro   0x00000000      0x34e CMakeFiles/stm32_template.dir/ssd1306.c.obj
  .debug_macro   0x00000000       0x56 CMakeFiles/stm32_template.dir/ssd1306.c.obj
@@ -148,6 +184,12 @@ Discarded input sections
  .debug_macro   0x00000000       0x18 CMakeFiles/stm32_template.dir/ssd1306.c.obj
  .debug_macro   0x00000000      0xa8b CMakeFiles/stm32_template.dir/ssd1306.c.obj
  .debug_macro   0x00000000     0x7def CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .debug_line    0x00000000      0x24b CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .debug_str     0x00000000    0x33431 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .comment       0x00000000       0x27 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .debug_frame   0x00000000       0xc0 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .ARM.attributes
+                0x00000000       0x2d CMakeFiles/stm32_template.dir/ssd1306.c.obj
  .group         0x00000000        0xc CMakeFiles/stm32_template.dir/timer.c.obj
  .group         0x00000000        0xc CMakeFiles/stm32_template.dir/timer.c.obj
  .group         0x00000000        0xc CMakeFiles/stm32_template.dir/timer.c.obj
@@ -158,6 +200,19 @@ Discarded input sections
  .text          0x00000000        0x0 CMakeFiles/stm32_template.dir/timer.c.obj
  .data          0x00000000        0x0 CMakeFiles/stm32_template.dir/timer.c.obj
  .bss           0x00000000        0x0 CMakeFiles/stm32_template.dir/timer.c.obj
+ .text.NVIC_EnableIRQ
+                0x00000000       0x30 CMakeFiles/stm32_template.dir/timer.c.obj
+ .text.NVIC_ClearPendingIRQ
+                0x00000000       0x34 CMakeFiles/stm32_template.dir/timer.c.obj
+ .text.TIM1_Init_1s
+                0x00000000       0x70 CMakeFiles/stm32_template.dir/timer.c.obj
+ .debug_info    0x00000000      0x63f CMakeFiles/stm32_template.dir/timer.c.obj
+ .debug_abbrev  0x00000000      0x157 CMakeFiles/stm32_template.dir/timer.c.obj
+ .debug_aranges
+                0x00000000       0x30 CMakeFiles/stm32_template.dir/timer.c.obj
+ .debug_rnglists
+                0x00000000       0x1f CMakeFiles/stm32_template.dir/timer.c.obj
+ .debug_macro   0x00000000       0x5f CMakeFiles/stm32_template.dir/timer.c.obj
  .debug_macro   0x00000000      0xaba CMakeFiles/stm32_template.dir/timer.c.obj
  .debug_macro   0x00000000      0x34e CMakeFiles/stm32_template.dir/timer.c.obj
  .debug_macro   0x00000000       0x56 CMakeFiles/stm32_template.dir/timer.c.obj
@@ -165,6 +220,29 @@ Discarded input sections
  .debug_macro   0x00000000       0x18 CMakeFiles/stm32_template.dir/timer.c.obj
  .debug_macro   0x00000000      0xa8b CMakeFiles/stm32_template.dir/timer.c.obj
  .debug_macro   0x00000000     0x7def CMakeFiles/stm32_template.dir/timer.c.obj
+ .debug_line    0x00000000      0x1ba CMakeFiles/stm32_template.dir/timer.c.obj
+ .debug_str     0x00000000    0x33806 CMakeFiles/stm32_template.dir/timer.c.obj
+ .comment       0x00000000       0x27 CMakeFiles/stm32_template.dir/timer.c.obj
+ .debug_frame   0x00000000       0x7c CMakeFiles/stm32_template.dir/timer.c.obj
+ .ARM.attributes
+                0x00000000       0x2d CMakeFiles/stm32_template.dir/timer.c.obj
+ .group         0x00000000        0xc CMakeFiles/stm32_template.dir/uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/stm32_template.dir/uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/stm32_template.dir/uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/stm32_template.dir/uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/stm32_template.dir/uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/stm32_template.dir/uart.c.obj
+ .group         0x00000000        0xc CMakeFiles/stm32_template.dir/uart.c.obj
+ .text          0x00000000        0x0 CMakeFiles/stm32_template.dir/uart.c.obj
+ .data          0x00000000        0x0 CMakeFiles/stm32_template.dir/uart.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_macro   0x00000000      0xaba CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_macro   0x00000000       0x56 CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_macro   0x00000000       0x3a CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_macro   0x00000000       0x18 CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_macro   0x00000000      0xa8b CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_macro   0x00000000     0x7def CMakeFiles/stm32_template.dir/uart.c.obj
  .group         0x00000000        0xc CMakeFiles/stm32_template.dir/main.c.obj
  .group         0x00000000        0xc CMakeFiles/stm32_template.dir/main.c.obj
  .group         0x00000000        0xc CMakeFiles/stm32_template.dir/main.c.obj
@@ -206,7 +284,7 @@ Linker script and memory map
                 0x0800fc00                        __mcu_flash_eeprom_offset = (__mcu_flash_rom_offset + __mcu_flash_rom_size)
                 0x20005000                        _estack = (__mcu_ram_offset + __mcu_ram_size)
 
-.text           0x08000000      0x71a
+.text           0x08000000      0x89a
  *(.isr_vector .isr_vector.*)
  .isr_vector    0x08000000      0x10c CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
                 0x08000000                g_pfnVectors
@@ -254,6 +332,7 @@ Linker script and memory map
                 0x0800016c                USB_LP_CAN1_RX0_IRQHandler
                 0x0800016c                USB_HP_CAN1_TX_IRQHandler
                 0x0800016c                DMA1_Channel3_IRQHandler
+                0x0800016c                TIM1_UP_IRQHandler
                 0x0800016c                WWDG_IRQHandler
                 0x0800016c                TIM2_IRQHandler
                 0x0800016c                TIM1_BRK_IRQHandler
@@ -276,66 +355,57 @@ Linker script and memory map
                 0x080001dc        0xc CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
  .text.SetSysClockTo72
                 0x080001e8      0x100 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
- .text.SPI1_Init
-                0x080002e8       0x5c CMakeFiles/stm32_template.dir/spi.c.obj
-                0x080002e8                SPI1_Init
- .text.SPI1_Write
-                0x08000344       0x30 CMakeFiles/stm32_template.dir/spi.c.obj
-                0x08000344                SPI1_Write
- .text.delay_ms
-                0x08000374       0x34 CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .text.ssd1306_write_cmd
-                0x080003a8       0x44 CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .text.ssd1306_write_data
-                0x080003ec       0x44 CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .text.ssd1306_init
-                0x08000430       0xcc CMakeFiles/stm32_template.dir/ssd1306.c.obj
-                0x08000430                ssd1306_init
- .text.ssd1306_draw_digit
-                0x080004fc       0x74 CMakeFiles/stm32_template.dir/ssd1306.c.obj
-                0x080004fc                ssd1306_draw_digit
- .text.NVIC_EnableIRQ
-                0x08000570       0x30 CMakeFiles/stm32_template.dir/timer.c.obj
- .text.NVIC_ClearPendingIRQ
-                0x080005a0       0x34 CMakeFiles/stm32_template.dir/timer.c.obj
- .text.TIM1_Init_1s
-                0x080005d4       0x70 CMakeFiles/stm32_template.dir/timer.c.obj
-                0x080005d4                TIM1_Init_1s
- .text.TIM1_UP_IRQHandler
-                0x08000644       0x60 CMakeFiles/stm32_template.dir/main.c.obj
-                0x08000644                TIM1_UP_IRQHandler
- .text.main     0x080006a4       0x44 CMakeFiles/stm32_template.dir/main.c.obj
-                0x080006a4                main
+ .text.UART_Init
+                0x080002e8       0x7c CMakeFiles/stm32_template.dir/uart.c.obj
+                0x080002e8                UART_Init
+ .text.UART_Write
+                0x08000364       0x30 CMakeFiles/stm32_template.dir/uart.c.obj
+                0x08000364                UART_Write
+ .text.UART_WriteInt
+                0x08000394       0x9c CMakeFiles/stm32_template.dir/uart.c.obj
+                0x08000394                UART_WriteInt
+ .text.UART_Read
+                0x08000430       0x44 CMakeFiles/stm32_template.dir/uart.c.obj
+                0x08000430                UART_Read
+ .text.UART_WriteString
+                0x08000474       0x32 CMakeFiles/stm32_template.dir/uart.c.obj
+                0x08000474                UART_WriteString
+ .text.parse_int
+                0x080004a6       0xc0 CMakeFiles/stm32_template.dir/main.c.obj
+ *fill*         0x08000566        0x2 
+ .text.process_expression
+                0x08000568      0x194 CMakeFiles/stm32_template.dir/main.c.obj
+ .text.main     0x080006fc       0xac CMakeFiles/stm32_template.dir/main.c.obj
+                0x080006fc                main
  *(.glue_7t)
- .glue_7t       0x080006e8        0x0 linker stubs
+ .glue_7t       0x080007a8        0x0 linker stubs
  *(.glue_7)
- .glue_7        0x080006e8        0x0 linker stubs
+ .glue_7        0x080007a8        0x0 linker stubs
  *(.rodata .rodata* .gnu.linkonce.r.*)
- .rodata.digits_5x7
-                0x080006e8       0x32 CMakeFiles/stm32_template.dir/ssd1306.c.obj
+ .rodata        0x080007a8       0xf2 CMakeFiles/stm32_template.dir/main.c.obj
 
-.vfp11_veneer   0x0800071c        0x0
- .vfp11_veneer  0x0800071c        0x0 linker stubs
+.vfp11_veneer   0x0800089c        0x0
+ .vfp11_veneer  0x0800089c        0x0 linker stubs
 
-.v4_bx          0x0800071c        0x0
- .v4_bx         0x0800071c        0x0 linker stubs
+.v4_bx          0x0800089c        0x0
+ .v4_bx         0x0800089c        0x0 linker stubs
 
-.iplt           0x0800071c        0x0
- .iplt          0x0800071c        0x0 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
+.iplt           0x0800089c        0x0
+ .iplt          0x0800089c        0x0 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
 
-.rel.dyn        0x0800071c        0x0
- .rel.iplt      0x0800071c        0x0 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
+.rel.dyn        0x0800089c        0x0
+ .rel.iplt      0x0800089c        0x0 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
 
 .ARM.extab
  *(.ARM.extab* .gnu.linkonce.armextab.*)
 
 .ARM.exidx
  *(.ARM.exidx* .gnu.linkonce.armexidx.*)
-                0x0800071c                        . = ALIGN (0x4)
-                0x0800071c                        _etext = .
-                0x0800071c                        _sidata = .
+                0x0800089c                        . = ALIGN (0x4)
+                0x0800089c                        _etext = .
+                0x0800089c                        _sidata = .
 
-.data           0x20000000        0x0 load address 0x0800071c
+.data           0x20000000        0x0 load address 0x0800089c
                 0x20000000                        _sdata = .
  *(.data .data.*)
                 0x20000000                        . = ALIGN (0x4)
@@ -344,86 +414,69 @@ Linker script and memory map
 .igot.plt       0x20000000        0x0
  .igot.plt      0x20000000        0x0 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
 
-.bss            0x20000000        0x4
+.bss            0x20000000        0x0
                 0x20000000                        _sbss = .
  *(.bss .bss.*)
- .bss.current_digit
-                0x20000000        0x1 CMakeFiles/stm32_template.dir/main.c.obj
- .bss.need_redraw
-                0x20000001        0x1 CMakeFiles/stm32_template.dir/main.c.obj
  *(COMMON)
-                0x20000004                        . = ALIGN (0x4)
- *fill*         0x20000002        0x2 
-                0x20000004                        _ebss = .
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _ebss = .
 
-.ram_storage    0x20000004        0x0
-                0x20000004                        . = ALIGN (0x4)
+.ram_storage    0x20000000        0x0
+                0x20000000                        . = ALIGN (0x4)
  *(.ram_storage .ram_storage.*)
 
-.co_stack       0x20000004      0x404
-                0x20000008                        . = ALIGN (0x8)
- *fill*         0x20000004        0x4 
+.co_stack       0x20000000      0x400
+                0x20000000                        . = ALIGN (0x8)
  *(.co_stack .co_stack.*)
- .co_stack      0x20000008      0x400 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
-                0x20000008                pulStack
-                0x20000408                        . = ALIGN (0x4)
-                0x20000408                        _end = .
+ .co_stack      0x20000000      0x400 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
+                0x20000000                pulStack
+                0x20000400                        . = ALIGN (0x4)
+                0x20000400                        _end = .
 LOAD CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
 LOAD CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
 LOAD CMakeFiles/stm32_template.dir/syscalls/syscalls.c.obj
 LOAD CMakeFiles/stm32_template.dir/spi.c.obj
 LOAD CMakeFiles/stm32_template.dir/ssd1306.c.obj
 LOAD CMakeFiles/stm32_template.dir/timer.c.obj
+LOAD CMakeFiles/stm32_template.dir/uart.c.obj
 LOAD CMakeFiles/stm32_template.dir/main.c.obj
 OUTPUT(build/stm32_template.elf elf32-littlearm)
 LOAD linker stubs
 
-.debug_info     0x00000000     0x13ec
+.debug_info     0x00000000      0xadd
  .debug_info    0x00000000      0x109 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
  .debug_info    0x00000109      0x462 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
- .debug_info    0x0000056b      0x2de CMakeFiles/stm32_template.dir/spi.c.obj
- .debug_info    0x00000849      0x22b CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .debug_info    0x00000a74      0x63f CMakeFiles/stm32_template.dir/timer.c.obj
- .debug_info    0x000010b3      0x339 CMakeFiles/stm32_template.dir/main.c.obj
+ .debug_info    0x0000056b      0x360 CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_info    0x000008cb      0x212 CMakeFiles/stm32_template.dir/main.c.obj
 
-.debug_abbrev   0x00000000      0x77d
+.debug_abbrev   0x00000000      0x521
  .debug_abbrev  0x00000000       0xee CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
  .debug_abbrev  0x000000ee      0x181 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
- .debug_abbrev  0x0000026f       0xea CMakeFiles/stm32_template.dir/spi.c.obj
- .debug_abbrev  0x00000359      0x1a9 CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .debug_abbrev  0x00000502      0x157 CMakeFiles/stm32_template.dir/timer.c.obj
- .debug_abbrev  0x00000659      0x124 CMakeFiles/stm32_template.dir/main.c.obj
+ .debug_abbrev  0x0000026f      0x169 CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_abbrev  0x000003d8      0x149 CMakeFiles/stm32_template.dir/main.c.obj
 
-.debug_aranges  0x00000000      0x128
+.debug_aranges  0x00000000       0xd0
  .debug_aranges
                 0x00000000       0x28 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
  .debug_aranges
                 0x00000028       0x38 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
  .debug_aranges
-                0x00000060       0x30 CMakeFiles/stm32_template.dir/spi.c.obj
+                0x00000060       0x40 CMakeFiles/stm32_template.dir/uart.c.obj
  .debug_aranges
-                0x00000090       0x40 CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .debug_aranges
-                0x000000d0       0x30 CMakeFiles/stm32_template.dir/timer.c.obj
- .debug_aranges
-                0x00000100       0x28 CMakeFiles/stm32_template.dir/main.c.obj
+                0x000000a0       0x30 CMakeFiles/stm32_template.dir/main.c.obj
 
 .debug_rnglists
-                0x00000000       0xc3
+                0x00000000       0x8e
  .debug_rnglists
                 0x00000000       0x19 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
  .debug_rnglists
                 0x00000019       0x27 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
  .debug_rnglists
-                0x00000040       0x1f CMakeFiles/stm32_template.dir/spi.c.obj
+                0x00000040       0x2c CMakeFiles/stm32_template.dir/uart.c.obj
  .debug_rnglists
-                0x0000005f       0x2c CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .debug_rnglists
-                0x0000008b       0x1f CMakeFiles/stm32_template.dir/timer.c.obj
- .debug_rnglists
-                0x000000aa       0x19 CMakeFiles/stm32_template.dir/main.c.obj
+                0x0000006c       0x22 CMakeFiles/stm32_template.dir/main.c.obj
 
-.debug_macro    0x00000000     0x994b
+.debug_macro    0x00000000     0x986d
  .debug_macro   0x00000000       0x1d CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
  .debug_macro   0x0000001d      0xaba CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
  .debug_macro   0x00000ad7       0x62 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
@@ -433,43 +486,31 @@ LOAD linker stubs
  .debug_macro   0x00000f17       0x18 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
  .debug_macro   0x00000f2f      0xa8b CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
  .debug_macro   0x000019ba     0x7def CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
- .debug_macro   0x000097a9       0x5f CMakeFiles/stm32_template.dir/spi.c.obj
- .debug_macro   0x00009808       0x7b CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .debug_macro   0x00009883       0x5f CMakeFiles/stm32_template.dir/timer.c.obj
- .debug_macro   0x000098e2       0x69 CMakeFiles/stm32_template.dir/main.c.obj
+ .debug_macro   0x000097a9       0x5f CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_macro   0x00009808       0x65 CMakeFiles/stm32_template.dir/main.c.obj
 
-.debug_line     0x00000000      0xacd
+.debug_line     0x00000000      0x89b
  .debug_line    0x00000000       0xb1 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
  .debug_line    0x000000b1      0x2c6 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
- .debug_line    0x00000377      0x1bb CMakeFiles/stm32_template.dir/spi.c.obj
- .debug_line    0x00000532      0x24b CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .debug_line    0x0000077d      0x1ba CMakeFiles/stm32_template.dir/timer.c.obj
- .debug_line    0x00000937      0x196 CMakeFiles/stm32_template.dir/main.c.obj
+ .debug_line    0x00000377      0x247 CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_line    0x000005be      0x2dd CMakeFiles/stm32_template.dir/main.c.obj
 
-.debug_str      0x00000000    0x33a75
- .debug_str     0x00000000    0x33a75 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
+.debug_str      0x00000000    0x335b9
+ .debug_str     0x00000000    0x335b9 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
                                0x2efc (size before relaxing)
- .debug_str     0x00033a75        0x0 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
+ .debug_str     0x000335b9        0x0 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
                               0x33503 (size before relaxing)
- .debug_str     0x00033a75        0x0 CMakeFiles/stm32_template.dir/spi.c.obj
-                              0x33478 (size before relaxing)
- .debug_str     0x00033a75        0x0 CMakeFiles/stm32_template.dir/ssd1306.c.obj
-                              0x33431 (size before relaxing)
- .debug_str     0x00033a75        0x0 CMakeFiles/stm32_template.dir/timer.c.obj
-                              0x33806 (size before relaxing)
- .debug_str     0x00033a75        0x0 CMakeFiles/stm32_template.dir/main.c.obj
-                              0x33500 (size before relaxing)
+ .debug_str     0x000335b9        0x0 CMakeFiles/stm32_template.dir/uart.c.obj
+                              0x3347c (size before relaxing)
+ .debug_str     0x000335b9        0x0 CMakeFiles/stm32_template.dir/main.c.obj
+                              0x33409 (size before relaxing)
 
 .comment        0x00000000       0x26
  .comment       0x00000000       0x26 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
                                  0x27 (size before relaxing)
  .comment       0x00000026        0x0 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
                                  0x27 (size before relaxing)
- .comment       0x00000026        0x0 CMakeFiles/stm32_template.dir/spi.c.obj
-                                 0x27 (size before relaxing)
- .comment       0x00000026        0x0 CMakeFiles/stm32_template.dir/ssd1306.c.obj
-                                 0x27 (size before relaxing)
- .comment       0x00000026        0x0 CMakeFiles/stm32_template.dir/timer.c.obj
+ .comment       0x00000026        0x0 CMakeFiles/stm32_template.dir/uart.c.obj
                                  0x27 (size before relaxing)
  .comment       0x00000026        0x0 CMakeFiles/stm32_template.dir/main.c.obj
                                  0x27 (size before relaxing)
@@ -481,18 +522,12 @@ LOAD linker stubs
  .ARM.attributes
                 0x0000002d       0x2d CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
  .ARM.attributes
-                0x0000005a       0x2d CMakeFiles/stm32_template.dir/spi.c.obj
+                0x0000005a       0x2d CMakeFiles/stm32_template.dir/uart.c.obj
  .ARM.attributes
-                0x00000087       0x2d CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .ARM.attributes
-                0x000000b4       0x2d CMakeFiles/stm32_template.dir/timer.c.obj
- .ARM.attributes
-                0x000000e1       0x2d CMakeFiles/stm32_template.dir/main.c.obj
+                0x00000087       0x2d CMakeFiles/stm32_template.dir/main.c.obj
 
-.debug_frame    0x00000000      0x2e4
+.debug_frame    0x00000000      0x228
  .debug_frame   0x00000000       0x4c CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
  .debug_frame   0x0000004c       0x98 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
- .debug_frame   0x000000e4       0x78 CMakeFiles/stm32_template.dir/spi.c.obj
- .debug_frame   0x0000015c       0xc0 CMakeFiles/stm32_template.dir/ssd1306.c.obj
- .debug_frame   0x0000021c       0x7c CMakeFiles/stm32_template.dir/timer.c.obj
- .debug_frame   0x00000298       0x4c CMakeFiles/stm32_template.dir/main.c.obj
+ .debug_frame   0x000000e4       0xc8 CMakeFiles/stm32_template.dir/uart.c.obj
+ .debug_frame   0x000001ac       0x7c CMakeFiles/stm32_template.dir/main.c.obj

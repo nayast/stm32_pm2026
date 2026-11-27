@@ -50,6 +50,7 @@ set(SOURCE_FILES
     spi.c
     ssd1306.c
     timer.c
+    uart.c
     main.c)
 
 

@@ -7,16 +7,14 @@ void UART_Init(void) {
 
     GPIOA->CRH |= (0x9U << (4U * 1U));
 
-    GPIOA->CRH |= (0x8U << (4U * 2U));
-    GPIOA->ODR |= (1U << 10U);
+    GPIOA->CRH |= (0x4U << (4U * 2U));
 
-    
     USART1->BRR = (468U << 4) | 12U;
 
-    
     USART1->CR1 = 0U;
     USART1->CR1 |= USART_CR1_TE | USART_CR1_RE | USART_CR1_UE;
 }
+
 
 void UART_Write(uint8_t data) {
     while ((USART1->SR & USART_SR_TXE) == 0U) {
@@ -54,6 +52,7 @@ void UART_WriteInt(int32_t val) {
 
 uint8_t UART_Read(void) {
     while (1) {
+        (void)GPIOA->IDR;
         uint32_t sr = USART1->SR;
 
         if ((sr & USART_SR_ORE) != 0U) {
@@ -66,6 +65,7 @@ uint8_t UART_Read(void) {
         }
     }
 }
+
 
 void UART_WriteString(const char *str) {
     while (*str != '\0') {

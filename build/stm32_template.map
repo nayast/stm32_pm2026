@@ -284,7 +284,7 @@ Linker script and memory map
                 0x0800fc00                        __mcu_flash_eeprom_offset = (__mcu_flash_rom_offset + __mcu_flash_rom_size)
                 0x20005000                        _estack = (__mcu_ram_offset + __mcu_ram_size)
 
-.text           0x08000000      0x89a
+.text           0x08000000      0x896
  *(.isr_vector .isr_vector.*)
  .isr_vector    0x08000000      0x10c CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
                 0x08000000                g_pfnVectors
@@ -356,56 +356,56 @@ Linker script and memory map
  .text.SetSysClockTo72
                 0x080001e8      0x100 CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj
  .text.UART_Init
-                0x080002e8       0x7c CMakeFiles/stm32_template.dir/uart.c.obj
+                0x080002e8       0x70 CMakeFiles/stm32_template.dir/uart.c.obj
                 0x080002e8                UART_Init
  .text.UART_Write
-                0x08000364       0x30 CMakeFiles/stm32_template.dir/uart.c.obj
-                0x08000364                UART_Write
+                0x08000358       0x30 CMakeFiles/stm32_template.dir/uart.c.obj
+                0x08000358                UART_Write
  .text.UART_WriteInt
-                0x08000394       0x9c CMakeFiles/stm32_template.dir/uart.c.obj
-                0x08000394                UART_WriteInt
+                0x08000388       0x9c CMakeFiles/stm32_template.dir/uart.c.obj
+                0x08000388                UART_WriteInt
  .text.UART_Read
-                0x08000430       0x44 CMakeFiles/stm32_template.dir/uart.c.obj
-                0x08000430                UART_Read
+                0x08000424       0x4c CMakeFiles/stm32_template.dir/uart.c.obj
+                0x08000424                UART_Read
  .text.UART_WriteString
-                0x08000474       0x32 CMakeFiles/stm32_template.dir/uart.c.obj
-                0x08000474                UART_WriteString
+                0x08000470       0x32 CMakeFiles/stm32_template.dir/uart.c.obj
+                0x08000470                UART_WriteString
  .text.parse_int
-                0x080004a6       0xc0 CMakeFiles/stm32_template.dir/main.c.obj
- *fill*         0x08000566        0x2 
+                0x080004a2       0xc0 CMakeFiles/stm32_template.dir/main.c.obj
+ *fill*         0x08000562        0x2 
  .text.process_expression
-                0x08000568      0x194 CMakeFiles/stm32_template.dir/main.c.obj
- .text.main     0x080006fc       0xac CMakeFiles/stm32_template.dir/main.c.obj
-                0x080006fc                main
+                0x08000564      0x194 CMakeFiles/stm32_template.dir/main.c.obj
+ .text.main     0x080006f8       0xac CMakeFiles/stm32_template.dir/main.c.obj
+                0x080006f8                main
  *(.glue_7t)
- .glue_7t       0x080007a8        0x0 linker stubs
+ .glue_7t       0x080007a4        0x0 linker stubs
  *(.glue_7)
- .glue_7        0x080007a8        0x0 linker stubs
+ .glue_7        0x080007a4        0x0 linker stubs
  *(.rodata .rodata* .gnu.linkonce.r.*)
- .rodata        0x080007a8       0xf2 CMakeFiles/stm32_template.dir/main.c.obj
+ .rodata        0x080007a4       0xf2 CMakeFiles/stm32_template.dir/main.c.obj
 
-.vfp11_veneer   0x0800089c        0x0
- .vfp11_veneer  0x0800089c        0x0 linker stubs
+.vfp11_veneer   0x08000898        0x0
+ .vfp11_veneer  0x08000898        0x0 linker stubs
 
-.v4_bx          0x0800089c        0x0
- .v4_bx         0x0800089c        0x0 linker stubs
+.v4_bx          0x08000898        0x0
+ .v4_bx         0x08000898        0x0 linker stubs
 
-.iplt           0x0800089c        0x0
- .iplt          0x0800089c        0x0 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
+.iplt           0x08000898        0x0
+ .iplt          0x08000898        0x0 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
 
-.rel.dyn        0x0800089c        0x0
- .rel.iplt      0x0800089c        0x0 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
+.rel.dyn        0x08000898        0x0
+ .rel.iplt      0x08000898        0x0 CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj
 
 .ARM.extab
  *(.ARM.extab* .gnu.linkonce.armextab.*)
 
 .ARM.exidx
  *(.ARM.exidx* .gnu.linkonce.armexidx.*)
-                0x0800089c                        . = ALIGN (0x4)
-                0x0800089c                        _etext = .
-                0x0800089c                        _sidata = .
+                0x08000898                        . = ALIGN (0x4)
+                0x08000898                        _etext = .
+                0x08000898                        _sidata = .
 
-.data           0x20000000        0x0 load address 0x0800089c
+.data           0x20000000        0x0 load address 0x08000898
                 0x20000000                        _sdata = .
  *(.data .data.*)
                 0x20000000                        . = ALIGN (0x4)

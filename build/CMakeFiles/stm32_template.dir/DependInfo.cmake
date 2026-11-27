@@ -14,6 +14,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/vboxuser/mc/stm32_pm2026/stm32/startup/startup_stm32f10x_md.c" "CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj" "gcc" "CMakeFiles/stm32_template.dir/stm32/startup/startup_stm32f10x_md.c.obj.d"
   "/home/vboxuser/mc/stm32_pm2026/stm32/system_stm32f10x.c" "CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj" "gcc" "CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj.d"
   "/home/vboxuser/mc/stm32_pm2026/syscalls/syscalls.c" "CMakeFiles/stm32_template.dir/syscalls/syscalls.c.obj" "gcc" "CMakeFiles/stm32_template.dir/syscalls/syscalls.c.obj.d"
+  "/home/vboxuser/mc/stm32_pm2026/timer.c" "CMakeFiles/stm32_template.dir/timer.c.obj" "gcc" "CMakeFiles/stm32_template.dir/timer.c.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

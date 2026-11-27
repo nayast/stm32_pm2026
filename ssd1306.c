@@ -2,10 +2,22 @@
 #include "spi.h"
 #include <stm32f10x.h>
 
+#define RES_PIN 2U
+#define DC_PIN  6U
+#define CS_PIN  4U
 
-#define RES_PIN  2U
-#define DC_PIN   6U
-#define CS_PIN   4U
+static const uint8_t digits_5x7[10][5] = {
+    {0x3E, 0x51, 0x49, 0x45, 0x3E}, // 0
+    {0x00, 0x42, 0x7F, 0x40, 0x00}, // 1
+    {0x42, 0x61, 0x51, 0x49, 0x46}, // 2
+    {0x21, 0x41, 0x45, 0x4B, 0x31}, // 3
+    {0x18, 0x14, 0x12, 0x7F, 0x10}, // 4
+    {0x27, 0x45, 0x45, 0x45, 0x39}, // 5
+    {0x3C, 0x4A, 0x49, 0x49, 0x30}, // 6
+    {0x01, 0x71, 0x09, 0x05, 0x03}, // 7
+    {0x36, 0x49, 0x49, 0x49, 0x36}, // 8
+    {0x06, 0x49, 0x49, 0x29, 0x1E}  // 9
+};
 
 static void delay_ms(uint32_t ms) {
     for (uint32_t i = 0; i < ms * 8000; i++) {
@@ -45,10 +57,8 @@ void ssd1306_init(void) {
     ssd1306_write_cmd(0x40);
     ssd1306_write_cmd(0x8D);
     ssd1306_write_cmd(0x14);
-    
-    ssd1306_write_cmd(0x20); 
-    ssd1306_write_cmd(0x00); 
-
+    ssd1306_write_cmd(0x20);
+    ssd1306_write_cmd(0x00);
     ssd1306_write_cmd(0xA1);
     ssd1306_write_cmd(0xC8);
     ssd1306_write_cmd(0xDA);
@@ -64,23 +74,21 @@ void ssd1306_init(void) {
     ssd1306_write_cmd(0xAF);
 }
 
-void ssd1306_draw_chessboard(void) {
+void ssd1306_draw_digit(uint8_t digit) {
+    if (digit > 9U) {
+        digit = 0U;
+    }
+
     ssd1306_write_cmd(0x21);
     ssd1306_write_cmd(0x00);
-    ssd1306_write_cmd(0x7F);
-    
+    ssd1306_write_cmd(0x05);
+
     ssd1306_write_cmd(0x22);
     ssd1306_write_cmd(0x00);
-    ssd1306_write_cmd(0x07);
+    ssd1306_write_cmd(0x00);
 
-    for (uint16_t i = 0; i < 1024; i++) {
-        uint8_t page = i / 128;
-        uint8_t col = i % 128;
-        
-        if ((page / 1 + col / 8) % 2 == 0) {
-            ssd1306_write_data(0xFF);
-        } else {
-            ssd1306_write_data(0x00);
-        }
+    for (uint8_t i = 0; i < 5; i++) {
+        ssd1306_write_data(digits_5x7[digit][i]);
     }
+    ssd1306_write_data(0x00);
 }

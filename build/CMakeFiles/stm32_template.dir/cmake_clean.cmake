@@ -11,6 +11,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/stm32_template.dir/stm32/system_stm32f10x.c.obj.d"
   "CMakeFiles/stm32_template.dir/syscalls/syscalls.c.obj"
   "CMakeFiles/stm32_template.dir/syscalls/syscalls.c.obj.d"
+  "CMakeFiles/stm32_template.dir/timer.c.obj"
+  "CMakeFiles/stm32_template.dir/timer.c.obj.d"
   "build/stm32_template.elf"
   "build/stm32_template.pdb"
 )

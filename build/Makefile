@@ -312,6 +312,30 @@ syscalls/syscalls.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/stm32_template.dir/build.make CMakeFiles/stm32_template.dir/syscalls/syscalls.c.s
 .PHONY : syscalls/syscalls.c.s
 
+timer.obj: timer.c.obj
+.PHONY : timer.obj
+
+# target to build an object file
+timer.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stm32_template.dir/build.make CMakeFiles/stm32_template.dir/timer.c.obj
+.PHONY : timer.c.obj
+
+timer.i: timer.c.i
+.PHONY : timer.i
+
+# target to preprocess a source file
+timer.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stm32_template.dir/build.make CMakeFiles/stm32_template.dir/timer.c.i
+.PHONY : timer.c.i
+
+timer.s: timer.c.s
+.PHONY : timer.s
+
+# target to generate assembly for a file
+timer.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/stm32_template.dir/build.make CMakeFiles/stm32_template.dir/timer.c.s
+.PHONY : timer.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -342,6 +366,9 @@ help:
 	@echo "... syscalls/syscalls.obj"
 	@echo "... syscalls/syscalls.i"
 	@echo "... syscalls/syscalls.s"
+	@echo "... timer.obj"
+	@echo "... timer.i"
+	@echo "... timer.s"
 .PHONY : help
 
 

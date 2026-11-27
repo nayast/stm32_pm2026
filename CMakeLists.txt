@@ -49,6 +49,7 @@ set(SOURCE_FILES
     syscalls/syscalls.c
     spi.c
     ssd1306.c
+    timer.c
     main.c)
 
 
